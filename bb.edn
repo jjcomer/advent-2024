@@ -1,11 +1,10 @@
 {:paths ["src"]
- :deps {aysylu/loom {:mvn/version "1.0.2"}
-        org.clojure/math.numeric-tower {:mvn/version "0.1.0"}
-        org.clojure/math.combinatorics {:mvn/version "0.3.0"}
-        org.clojure/data.priority-map {:mvn/version "1.2.0"}
-        org.clojure/core.memoize {:mvn/version "1.1.266"}
-        org.flatland/ordered {:mvn/version "1.15.12"} 
-        cheshire/cheshire {:mvn/version "6.1.0"}
+ :deps {aysylu/loom {:mvn/version "1.2.4"}
+        org.clojure/math.numeric-tower {:mvn/version "0.1.1"}
+        org.clojure/math.combinatorics {:mvn/version "0.3.2"}
+        org.clojure/data.priority-map {:mvn/version "1.2.1"}
+        org.flatland/ordered {:mvn/version "1.16.13"} 
+        cheshire/cheshire {:mvn/version "6.2.1"}
         io.github.jjcomer/aoc-clj-elf {:mvn/version "0.4.0"}}
  :tasks {aoc {:doc "Advent of Code helper. Try: bb aoc help"
               :requires ([aoc-clj-elf.core :as aoc])
